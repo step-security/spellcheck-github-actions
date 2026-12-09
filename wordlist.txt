@@ -126,11 +126,8 @@ proffalken
 pymdown
 pyspelling
 riccardoporreca
-<<<<<<< c9b34d20c9657ea1a71f4209dbe4d90a0cf81a04
-=======
 rojopolis
 royfrancis
->>>>>>> 83db55ffb6e260f63bb37184b1312f7149d5806a
 sbates
 sexualized
 shoverbj
