@@ -1,6 +1,6 @@
 # REF: https://hub.docker.com/_/python
-# Python 3.14.9-slim-trixie
-FROM python:3.14.9-slim-trixie@sha256:35caba83af2fe6da9a5d922f9b0156f21d1246a48278c58a08bd253303ba42e8
+# Python 3.14.10-slim-trixie
+FROM python:3.14.10-slim-trixie@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f
 
 LABEL "com.github.actions.name"="Spellcheck Action"
 LABEL "com.github.actions.description"="Check spelling of files in repository"
@@ -16,6 +16,8 @@ COPY requirements.txt /requirements.txt
 COPY constraint.txt /constraint.txt
 COPY spellcheck.yaml /spellcheck.yaml
 COPY pwc.py /pwc.py
+COPY check_wordlists.py /check_wordlists.py
+COPY summarize.py /summarize.py
 
 # REF: https://docs.docker.com/develop/develop-images/dockerfile_best-practices/#apt-get
 ENV PIP_CONSTRAINT=/constraint.txt
