@@ -150,6 +150,10 @@ jobs:
         uses: step-security/spellcheck-github-actions@v0
 ```
 
+### Versioning
+
+From `1.0.0` onward, this project follows semantic versioning: breaking changes to the action's inputs or behavior bump the major version. Each major version has its own floating tag (`v0`, `v1`, …) that always points at that major line's latest release, including any later security backports, so pinning to `v0` or `v1` never pulls in a breaking change from a newer major.
+
 ## Specifying Sources Files To Check
 
 By default, this action will use the `sources:` list under each task in your config file to identify which files to scan. You can override this behaviour by setting `source_files` to the list of files or file patterns you want scanning.

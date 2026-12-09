@@ -5,8 +5,8 @@
   "action_type": "docker",
   "upstream": {
     "repository": "rojopolis/spellcheck-github-actions",
-    "synced_tag": "0.69.0",
-    "synced_commit": "dad57fc333130f4c9ae9632a6ad7ddc4de3515a2",
+    "synced_tag": "1.0.1",
+    "synced_commit": "78be9dbb78217f6319c989414ffa21aae05abf37",
     "archived": false
   }
 }
