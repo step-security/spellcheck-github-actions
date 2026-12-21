@@ -117,7 +117,7 @@ jobs:
           persist-credentials: false
 
       - name: Spellcheck
-        uses: step-security/spellcheck-github-actions@v0
+        uses: step-security/spellcheck-github-actions@v1
 ```
 
 This configuration file must be created in a the `.github/workflows/` directory.
@@ -147,8 +147,12 @@ jobs:
           persist-credentials: false
 
       - name: Spellcheck
-        uses: step-security/spellcheck-github-actions@v0
+        uses: step-security/spellcheck-github-actions@v1
 ```
+
+### Versioning
+
+From `1.0.0` onward, this project follows semantic versioning: breaking changes to the action's inputs or behavior bump the major version. Each major version has its own floating tag (`v0`, `v1`, …) that always points at that major line's latest release, including any later security backports, so pinning to `v0` or `v1` never pulls in a breaking change from a newer major.
 
 ## Specifying Sources Files To Check
 
@@ -225,7 +229,7 @@ jobs:
           persist-credentials: false
 
       - name: Spellcheck
-        uses: step-security/spellcheck-github-actions@v0
+        uses: step-security/spellcheck-github-actions@v1
         with:
           source_files: README.md CHANGELOG.md notes/Notes.md
           task_name: Markdown
@@ -260,7 +264,7 @@ jobs:
           persist-credentials: false
 
       - name: Spellcheck
-        uses: step-security/spellcheck-github-actions@v0
+        uses: step-security/spellcheck-github-actions@v1
         with:
           source_files: README.md CHANGELOG.md notes/Notes.md
           task_name: Markdown
@@ -369,7 +373,7 @@ jobs:
           persist-credentials: false
 
       - name: Spellcheck
-        uses: step-security/spellcheck-github-actions@v0
+        uses: step-security/spellcheck-github-actions@v1
         with:
           config_path: config/.spellcheck.yml # put path to configuration file here
           source_files: source/scanning.md source/triggers.md
@@ -500,7 +504,7 @@ The action can be specified to use `hunspell` instead of `aspell` by setting the
 
 ```yaml
     - name: Spellcheck
-      uses: step-security/spellcheck-github-actions@v0
+      uses: step-security/spellcheck-github-actions@v1
       with:
         task_name: Markdown
         spell_checker: hunspell
@@ -615,7 +619,7 @@ jobs:
           persist-credentials: false
 
       - name: Spellcheck
-        uses: step-security/spellcheck-github-actions@v0
+        uses: step-security/spellcheck-github-actions@v1
         with:
           config_path: .github/spellcheck.yml
           skip_dict_compile: true # <--- set to true to skip custom dictionary compilation
@@ -655,7 +659,7 @@ jobs:
           persist-credentials: false
 
       - name: Spellcheck
-        uses: step-security/spellcheck-github-actions@v0
+        uses: step-security/spellcheck-github-actions@v1
         with:
           config_path: .github/spellcheck.yml # <--- put path to configuration file here
 ```
@@ -813,7 +817,7 @@ Your workflow could look something like this:
 
     - name: Run Spellcheck
       id: spellcheck
-      uses: step-security/spellcheck-github-actions@v0
+      uses: step-security/spellcheck-github-actions@v1
       with:
         task_name: Markdown
         source_files: ${{ steps.changed_files.outputs.all_changed_files }}
@@ -904,7 +908,7 @@ jobs:
           persist-credentials: false
 
       - name: Spellcheck
-        uses: step-security/spellcheck-github-actions@v0
+        uses: step-security/spellcheck-github-actions@v1
 ```
 
 This step adds an action, which checkout out the repository for inspection by linters and other actions like this one.

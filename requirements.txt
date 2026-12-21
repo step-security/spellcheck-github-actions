@@ -18,7 +18,7 @@ markdown==3.11.2
     #   pyspelling
 pymdown-extensions==12.3
     # via -r requirements.in
-pyspelling==2.13
+pyspelling==2.14
     # via -r requirements.in
 pyyaml==6.0.3
     # via
@@ -26,7 +26,7 @@ pyyaml==6.0.3
     #   pyspelling
 six==1.17.0
     # via html5lib
-soupsieve==3.0.4
+soupsieve==4.1
     # via
     #   beautifulsoup4
     #   pyspelling
